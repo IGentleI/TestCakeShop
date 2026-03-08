@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fff8f5;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #ff9aa2, #ffb7b2);
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+main {
+    max-width: 980px;
+    margin: 1.5rem auto;
+    padding: 0 1rem 2rem;
+}
+
+.card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 1.5rem;
+}
+
+.grid-form {
+    display: grid;
+    gap: 0.8rem;
+}
+
+input, textarea, button {
+    padding: 0.65rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+button {
+    background: #ff6f61;
+    color: #fff;
+    border: 0;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff5a4b;
+}
+
+.dessert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.dessert-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.buy-form {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.flash-list {
+    list-style: none;
+    padding: 0;
+}
+
+.flash {
+    border-radius: 8px;
+    padding: 0.75rem;
+    margin-bottom: 0.8rem;
+}
+
+.flash.success {
+    background: #e8f7e8;
+    border: 1px solid #8ace8a;
+}
+
+.flash.error {
+    background: #ffe6e6;
+    border: 1px solid #ffabab;
+}
